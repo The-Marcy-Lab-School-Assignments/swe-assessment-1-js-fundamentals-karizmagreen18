@@ -13,9 +13,12 @@
 // Question 1: petJudger
 // ============================================
 
-const petJudger = (petBreed, petName) => {
-  // Your code here
-};
+const petJudger = ('petBreed', 'petName') => {
+  if ('petBreed' || 'petName' === // missing
+   console.log(${`Missing information. Please provide a valid pet.`})
+}; else if {
+  
+}
 
 // ============================================
 // Question 2: loopFromOneUpToAnother
